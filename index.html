@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#050006">
+  <title>Для тебя ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section id="intro" class="intro">
+      <div class="terminal">
+        <p class="system">[system] Initializing heart.PROTOCOL_v2.0...</p>
+        <p>[status] <span class="ready">READY</span></p>
+      </div>
+      <div class="intro-copy">
+        <p>&gt; Для тебя приготовлено кое-что особенное...</p>
+        <button id="openButton" class="open-button" type="button">
+          <span aria-hidden="true">♡</span> СЕКРЕТНОЕ СООБЩЕНИЕ
+        </button>
+        <small>(нажми, чтобы открыть послание)</small>
+      </div>
+    </section>
+
+    <section id="experience" class="experience" aria-label="Романтическое послание">
+        <canvas id="heartCanvas" aria-label="Сердце из надписей на разных языках"></canvas>
+        <div id="centerMessage" class="center-message" aria-live="polite">
+          Я ЛЮБЛЮ ТЕБЯ, СОЛНЦЕ <span>❤️</span>
+        </div>
+        <button id="replayButton" class="replay-button" type="button">ещё раз ♥</button>
+        <div class="bottom-note">для тебя — на всех языках, на которые хватило слов 💗</div>
+      </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
